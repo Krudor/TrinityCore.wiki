@@ -26,7 +26,7 @@ GCC ≥ 4.7.2 (Linux only)
 MS Visual Studio ≥ 12 (2013 update 3) (Windows only) (we recommend Visual Studio community 2013)
 
 In case you choose Linux, we recommend to use Debian 8, it's the Linux we use to test compilations.  
-Remember 4.3.4 and 6.x branches are alpha, only intended for development, we don't recommend this branch to run a server, use git clone -b 3.3.5 http://github.com/TrinityCore/TrinityCore to obtain a playable branch.  
+Remember 6.x branches are alpha, only intended for development, we don't recommend this branch to run a server, use git clone -b 3.3.5 http://github.com/TrinityCore/TrinityCore to obtain a playable branch.  
 
 Contributing
 ============

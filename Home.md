@@ -9,7 +9,7 @@ You are welcome to create an account and help us improve and extend the wiki.
 Issues
 ======
 
-Read [this](http://www.trinitycore.org/f/topic/37-the-trinitycore-issuetracker-and-you/) before creating a ticket.  
+Read [this](https://github.com/TrinityCore/TrinityCore/blob/6.x/CONTRIBUTING.md) before creating a ticket.  
 If you have problems with TrinityCore instalation, read [this](http://www.trinitycore.org/f/topic/1518-trouble-with-your-trinity-install-readme-1st-faqs/) and [this](http://www.trinitycore.org/f/topic/10656-updating-or-starting-with-trinitycore-issues/)
 
 

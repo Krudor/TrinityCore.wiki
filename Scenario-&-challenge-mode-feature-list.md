@@ -1,6 +1,12 @@
 ## Welcome to Krudor's TrinityCore scenario and challenge modes branch.
 
-**This is the current status of the features involved**:
+**Warning!**
+
+You will not be able to run this branch as it does not contain the necessary database SQL updates required, but feel free to browse the code.
+
+The branch currently contains a variety of changes, some not related to scenarios or challenge modes specifically, so call it more an experimental branch for now.
+
+**This is the current status of the features**:
 * **Scenarios**
     - [x] UI display
     - [x] Update progress
